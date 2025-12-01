@@ -1,0 +1,7 @@
+cd Ecomerce-app
+git init
+git add .
+git commit -m "Initial e-commerce platform with admin dashboard, analytics, and COD orders"
+git branch -M main
+git remote add origin https://github.com/zmimis12-cpu/Ecomerce-app.git
+git push -u origin main
